@@ -1,0 +1,19 @@
+{
+  "name": "AI写作助手",
+  "short_name": "写作助手",
+  "description": "智能内容创作平台 - AI帮你写作",
+  "start_url": "/writing-assistant/",
+  "scope": "/writing-assistant/",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#0071e3",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
